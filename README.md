@@ -71,7 +71,7 @@ Hardware: NVIDIA T4 en Google Colab. Ultralytics 8.4.
 | E1 | Base, 224 px | 0,709 | 0,550 |
 | E2 | 320 px | 0,717 | 0,554 |
 | E3 | 320 px + dropout | 0,713 | 0,549 |
-| E4 | 320 px + dropout + congelar backbone | 0,726 | 0,539 |
+| E4 | 320 px + dropout + congelar las primeras 5 capas del backbone | 0,726 | 0,539 |
 
 Las cuatro configuraciones difieren menos que un desvío entre folds. El modelo está limitado por la cantidad de datos, no por su capacidad. Las curvas de pérdida lo confirman: la pérdida de validación toca su mínimo entre las épocas 3 y 7.
 
@@ -88,9 +88,9 @@ Agrupar las familias raras en `Otras` empeora todas las métricas. Por eso propo
 
 ### Errores por familia
 
-Los errores ocurren dentro del mismo grupo taxonómico:
-- dinoflagelados entre sí (Ceratiaceae ↔ Protoperidiniaceae);
-- diatomeas entre sí (Hemiaulaceae → Rhizosoleniaceae).
+45 de los 67 errores quedan dentro del mismo grupo taxonómico (diatomeas o dinoflagelados):
+- en los dinoflagelados el efecto es marcado: 12 de 18 errores, frente a un 31 % esperable al azar (Ceratiaceae ↔ Protoperidiniaceae, Dinophysiaceae hacia ambas);
+- en las diatomeas es débil: 33 de 49 errores, frente a un 62 % esperable, con confusiones sistemáticas como Hemiaulaceae → Rhizosoleniaceae.
 
 ![Matriz de confusión](docs/figs/confusion_agregada.png)
 ![F1 por familia](docs/figs/f1_por_clase.png)
