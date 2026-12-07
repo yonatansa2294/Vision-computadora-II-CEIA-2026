@@ -6,7 +6,7 @@ Comparamos **YOLOv8, YOLO11 y YOLO26** en sus variantes *nano* y *small* para cl
 
 **Resultado principal:** YOLOv8s-cls obtuvo el mejor desempeño, con **top‑1 = 0,709 ± 0,031** y **F1 macro = 0,550 ± 0,079** (validación cruzada de 5 folds, 14 familias).
 
-![F1 macro vs latencia](docs/figs/f1_vs_latencia_B.png)
+![F1 macro vs latencia](docs/figs/f1_vs_latencia.png)
 
 ## Contenido
 
@@ -75,7 +75,7 @@ Hardware: NVIDIA T4 en Google Colab. Ultralytics 8.4.
 
 Las cuatro configuraciones difieren menos que un desvío entre folds. El modelo está limitado por la cantidad de datos, no por su capacidad. Las curvas de pérdida lo confirman: la pérdida de validación toca su mínimo entre las épocas 3 y 7.
 
-![Curvas de pérdida](docs/figs/loss_curvas_B.webp)
+![Curvas de pérdida](docs/figs/loss_train_val_B.png)
 
 ### Variante A vs B
 
@@ -92,8 +92,8 @@ Los errores ocurren dentro del mismo grupo taxonómico:
 - dinoflagelados entre sí (Ceratiaceae ↔ Protoperidiniaceae);
 - diatomeas entre sí (Hemiaulaceae → Rhizosoleniaceae).
 
-![Matriz de confusión](docs/figs/confusion_agregada_B.png)
-![F1 por familia](docs/figs/f1_por_clase_B.webp)
+![Matriz de confusión](docs/figs/confusion_agregada.png)
+![F1 por familia](docs/figs/f1_por_clase.png)
 
 ## Cómo reproducir
 
