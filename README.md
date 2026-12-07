@@ -106,8 +106,8 @@ Los errores ocurren dentro del mismo grupo taxonómico:
 ### En local
 
 ```bash
-git clone https://github.com/yonatansa2294/Visi-n-por-computadora-II---CEIA-2026.git
-cd Visi-n-por-computadora-II---CEIA-2026
+git clone https://github.com/yonatansa2294/Vision-computadora-II-CEIA-2026.git
+cd Vision-computadora-II-CEIA-2026
 pip install -r requirements.txt
 python scripts/crop_ocular.py --src Dataset_400x --dst Dataset_400x_crop --mask --preview 20
 python scripts/build_splits.py --src Dataset_400x_crop --dst cls_dataset --min-count 5 --k 5 --rot90
